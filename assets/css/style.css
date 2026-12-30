@@ -928,8 +928,9 @@ ul {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 24px;
+  gap: 14px 24px;
 }
 
 .footer-links a:hover {
@@ -1055,6 +1056,12 @@ ul {
   .hero {
     padding-top: 48px;
     padding-bottom: 44px;
+  }
+
+  .hero-portrait-wrap {
+    justify-self: center;
+    margin-inline: auto;
+    max-width: 280px;
   }
 
   .section {
