@@ -84,6 +84,17 @@
     revealItems.forEach((el) => revealObserver.observe(el));
   }
 
+  // Smooth scroll to top (works reliably even with sticky header)
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? "auto" : "smooth",
+      });
+    });
+  });
+
   // Keep copyright year current
   const yearEl = document.getElementById("current-year");
   if (yearEl) {

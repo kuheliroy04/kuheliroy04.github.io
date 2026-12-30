@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /assets/img/
 Allow: /
 
 Sitemap: https://kuheliroy04.github.io/sitemap.xml
